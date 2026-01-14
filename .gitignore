@@ -4,13 +4,7 @@
 # Ignore le fichier contenant ta VRAIE clé API
 .env
 
-# ---------------------------------------------------------
-# 2. DONNÉES & BASE DE DONNÉES
-# ---------------------------------------------------------
 
-
-# Ignore les fichiers PDF qui traîneraient à la racine
-*.pdf
 
 # Ignore la base de données vectorielle (elle est recréée par ingest.py)
 chroma_db/
