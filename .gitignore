@@ -7,8 +7,7 @@
 # ---------------------------------------------------------
 # 2. DONNÉES & BASE DE DONNÉES
 # ---------------------------------------------------------
-# Ignore tout le dossier "data" (tes PDF ne seront pas sur GitHub)
-data/
+
 
 # Ignore les fichiers PDF qui traîneraient à la racine
 *.pdf
