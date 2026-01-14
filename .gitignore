@@ -1,0 +1,36 @@
+# ---------------------------------------------------------
+# 1. SÉCURITÉ (Le plus important)
+# ---------------------------------------------------------
+# Ignore le fichier contenant ta VRAIE clé API
+.env
+
+# ---------------------------------------------------------
+# 2. DONNÉES & BASE DE DONNÉES
+# ---------------------------------------------------------
+# Ignore tout le dossier "data" (tes PDF ne seront pas sur GitHub)
+data/
+
+# Ignore les fichiers PDF qui traîneraient à la racine
+*.pdf
+
+# Ignore la base de données vectorielle (elle est recréée par ingest.py)
+chroma_db/
+
+# ---------------------------------------------------------
+# 3. PYTHON & ENVIRONNEMENT
+# ---------------------------------------------------------
+# Fichiers cache de Python (inutiles)
+__pycache__/
+*.py[cod]
+
+# Ton environnement virtuel (lourd et inutile sur GitHub)
+.venv/
+venv/
+env/
+
+# ---------------------------------------------------------
+# 4. ÉDITEURS (VS Code, Pycharm...)
+# ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
